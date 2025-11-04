@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../arxiv/Coffeshop/Figmalarim/project-6"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "project.new"
+	}
+}
